@@ -2,8 +2,6 @@
 
 A simple web application that allows users to manage their tasks directly in their browser. This lightweight app is built using pure HTML, CSS, and JavaScript, with data stored locally using `localStorage` for a seamless and user-friendly experience. Enjoy an easy-to-use interface with complete control over your task list, without the need for server storage or third-party integrations.
 
-[https://kushagradhelia.github.io/Task-Manager/](https://kushagradhelia.github.io/Task-Manager/)
-
 ---
 
 ## Features:
